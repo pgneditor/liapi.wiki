@@ -57,6 +57,7 @@ Creates a tourney. Upon success the tourney create parameters are saved in `stat
 Tourneys are created from a username and a template. There is always a `default` template in `state.json`. You can copy it and add it to to `state.templates` under a new id. Edit the parameters, then you can use this id for creating a custom tournament.
 
 ```json
+{
 "templates": {
     "default": {
       "name": "Short Bullet Tourney",
@@ -80,4 +81,5 @@ Tourneys are created from a username and a template. There is always a `default`
       "teamBattleByTeam": ""
     }
   }
+}
 ```
