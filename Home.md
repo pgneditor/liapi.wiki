@@ -126,4 +126,13 @@ Template is either a full or partial template. It itself can have a template fie
 
 `createtourney username template`
 
-Here template is a template id. The whole template will be taken from `state.json`.
+Here template is a template key in `state.json`. The whole template will be taken from `state.json`. The template parameter is optional, if not present the default template will be used. Note that this should not be edited. To edit a template you have to create a separate template under a custom key ( other than default ).
+
+
+# Editing and saving `state.json`
+
+You can either edit the state with a text editor, or you can use the editor in the GUI, in which case to save it type:
+
+`save`
+
+at the GUI's command prompt. You will get a success message. If not, your JSON may very well be syntactically incorrect.
