@@ -26,7 +26,7 @@ Usage ( at the command prompt ):
 
 `liapicli login username password`
 
-## As GUI
+## As a GUI
 
 Needs global installation:
 
