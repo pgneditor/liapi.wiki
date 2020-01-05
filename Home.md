@@ -46,9 +46,37 @@ This will open up a browser window, in which you can see the state and issue com
 
 Logs in the user, obtains the cookie and stores it in `state.json`.
 
+### Node.js
+
+```javascript
+let { login } = require('liapi')
+
+login(username, password)
+```
+
+### CLI / GUI
+
+`login username password`
+
 ## jointourney
 
 Joins a tourney.
+
+### Node.js
+
+```javascript
+let { jointourney } = require('liapi')
+
+jointourney(tourneyid, username, password, teamid, callbackopt)
+```
+
+Arguments `password` ( tourney password, not user password ! ), `teamid` ( for team battles only ) and `callbackopt` ( defines a callback upon success ) are optional, use `null` to ignore them.
+
+### CLI / GUI
+
+`jointourney tourneyid username[:password] teamid`
+
+Note that you have to attach an optional password to the second argument with ":". You can omit the third teamid parameter.
 
 ## createtourney
 
@@ -83,3 +111,19 @@ Tourneys are created from a username and a template. There is always a `default`
   }
 }
 ```
+
+### Node.js
+
+```javascript
+let { createtourney } = require('liapi')
+
+createtourney(username, template)
+```
+
+Template is either a full or partial template. It itself can have a template field `template.template`, which is a string that specifies which template to use from `state.json`. Other fields then modify this original template. If omitted, the default template will be used as a basis.
+
+### CLI / GUI
+
+`createtourney username template`
+
+Here template is a template id. The whole template will be taken from `state.json`.
